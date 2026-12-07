@@ -27,7 +27,7 @@ DEFAULT_FFMPEG_CMD = "ffmpeg"
 DEFAULT_FFPROBE_CMD = "ffprobe"
 DEFAULT_TMP_DIR = Path(tempfile.gettempdir()) / "bruniceps"
 DEFAULT_ENCODING_PROFILES = {
-    "default": "-map 0 -c:v libsvtav1 -crf 32 -c:a aac -ac 2 -c:s copy",  # av1
+    "default": "-map 0 -c:v libsvtav1 -crf 32 -c:a aac -ac 2 -c:s copy -movflags +faststart -cues_to_front 1",  # av1
     "original": None
 }
 CONFIG_ENV_VAR = "BRUNICEPS_CONFIG"
